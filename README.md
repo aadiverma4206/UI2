@@ -1,16 +1,4 @@
-# basicuipart1
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Basic UI part 2:Assignment
+<img width="1809" height="922" alt="image" src="https://github.com/user-attachments/assets/a1589e75-386b-4efa-8369-a9bf72d533d9" />
+<img width="1796" height="917" alt="image" src="https://github.com/user-attachments/assets/cf319a49-9c95-4c20-938e-342261c81781" />
+<img width="1806" height="919" alt="image" src="https://github.com/user-attachments/assets/a97772eb-3e66-4072-8ab9-6c8141d27f72" />
